@@ -401,6 +401,11 @@ class ClaimJournal:
         return BoundRequest(request.company_id, request.channel, request.user_id, request.request_id, selector)
 
     def bind_arguments(self, selector, action, arguments):
+        # Callers may run on worker threads and share one SQLite connection.
+        with self._lock:
+            return self._bind_arguments(selector, action, arguments)
+
+    def _bind_arguments(self, selector, action, arguments):
         if self.read_only:
             raise PermissionError("READ_ONLY_CLAIM_RESOLVER")
         row = self.db.execute("SELECT request_id,action,approval_json,arguments_sha,claim_json "
