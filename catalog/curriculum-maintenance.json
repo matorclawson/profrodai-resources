@@ -4,7 +4,7 @@
     {"id": "catalog-provenance", "owner": "operator", "cadence_days": 39, "last_reviewed": "2026-11-08", "next_due": "2026-12-17", "review_evidence": "docs/maintenance-evidence/2026-11-09-catalog-acceptance.md"},
     {"id": "locked-dependencies", "owner": "maintainer", "cadence_days": 39, "last_reviewed": "2026-11-08", "next_due": "2026-12-17", "review_evidence": "docs/maintenance-evidence/2026-12-10-deadline.md"},
     {"id": "companion-accuracy", "owner": "operator", "cadence_days": 112, "last_reviewed": "2026-08-27", "next_due": "2026-12-17"},
-    {"id": "readme-links", "owner": "maintainer", "cadence_days": 112, "last_reviewed": "2026-08-27", "next_due": "2026-12-17"},
+    {"id": "readme-links", "owner": "maintainer", "cadence_days": 92, "last_reviewed": "2026-12-10", "next_due": "2027-03-12", "review_evidence": "docs/maintenance-evidence/2026-12-10-readme-links.md"},
     {"id": "safety-cost-accessibility", "owner": "operator", "cadence_days": 112, "last_reviewed": "2026-08-27", "next_due": "2026-12-17"}
   ]
 }

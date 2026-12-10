@@ -9,7 +9,7 @@ memory system correct because it accepted text.
 
 ## Source boundary and provenance
 
-Source: [`profrod-site/content/courses/tools-memory-and-multi-agent-systems/_course.md`](https://github.com/rodriveracom/profrod-site/tree/main/content/courses/tools-memory-and-multi-agent-systems). The
+Source: `profrod-site/content/courses/tools-memory-and-multi-agent-systems/_course.md`, published at [profrod.ai/courses/tools-memory-and-multi-agent-systems](https://profrod.ai/courses/tools-memory-and-multi-agent-systems). The
 lab is a tiny local analogue, not a copy of a production memory implementation.
 
 ## Module-to-lab roadmap

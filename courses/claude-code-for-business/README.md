@@ -9,7 +9,7 @@ scope, recompute evidence, retain reusable instructions, and hold an outbound dr
 
 ## Source boundary and provenance
 
-Source: [`profrod-site/content/courses/claude-code-for-business/_course.md`](https://github.com/rodriveracom/profrod-site/tree/main/content/courses/claude-code-for-business). This is a
+Source: `profrod-site/content/courses/claude-code-for-business/_course.md`, published at [profrod.ai/courses/claude-code-for-business](https://profrod.ai/courses/claude-code-for-business). This is a
 small deterministic teaching slice, not copied course content or a live Claude Code integration.
 
 The pinned Claude Code 101 course is a legacy-modernization source, and the fictional Xolo

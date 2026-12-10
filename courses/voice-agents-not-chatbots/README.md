@@ -9,7 +9,7 @@ conversation has already been marked complete.
 
 ## Source boundary and provenance
 
-Source: [`profrod-site/content/courses/voice-agents-not-chatbots/_course.md`](https://github.com/rodriveracom/profrod-site/tree/main/content/courses/voice-agents-not-chatbots). This is a
+Source: `profrod-site/content/courses/voice-agents-not-chatbots/_course.md`, published at [profrod.ai/courses/voice-agents-not-chatbots](https://profrod.ai/courses/voice-agents-not-chatbots). This is a
 text-only state-machine slice, not a telephony integration or voice-quality claim.
 
 ## Module-to-lab roadmap

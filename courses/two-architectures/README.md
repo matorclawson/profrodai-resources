@@ -9,7 +9,7 @@ deterministic or stochastic workflow boundary.
 
 ## Source boundary and provenance
 
-Source: [`profrod-site/content/courses/two-architectures/_course.md`](https://github.com/rodriveracom/profrod-site/tree/main/content/courses/two-architectures). The lab is a deterministic
+Source: `profrod-site/content/courses/two-architectures/_course.md`, published at [profrod.ai/courses/two-architectures](https://profrod.ai/courses/two-architectures). The lab is a deterministic
 classification exercise, not an implementation of either named architecture from the course.
 
 ## Module-to-lab roadmap
