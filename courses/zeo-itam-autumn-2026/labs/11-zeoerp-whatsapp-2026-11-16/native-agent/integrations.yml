@@ -1,6 +1,3 @@
-llm:
-  model_group: itam-operator
-  max_prompt_tokens: 8000
 model_groups:
   - id: itam-operator
     models:

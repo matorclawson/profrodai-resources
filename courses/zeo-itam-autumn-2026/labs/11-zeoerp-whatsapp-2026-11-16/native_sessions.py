@@ -54,7 +54,7 @@ class LocalERPSettings(BaseModel):
 class NativeERPSessions:
     """Initialize and check all advertised schemas before exposing a session.
 
-    Uses the existing MCP 1.28.1 consumer API. There is no version fallback,
+    Uses the existing MCP 1.30.0 consumer API. There is no version fallback,
     environment proxy, redirect, HTTP retry or termination DELETE. The outer
     caller's request deadline still applies to the complete tool operation.
     """
@@ -69,7 +69,7 @@ class NativeERPSessions:
         if (type(context_header) is not str or not 0 < len(context_header) <= 256
                 or any(not 32 <= ord(char) <= 126 for char in context_header)):
             raise ValueError("VERIFIED_CONTEXT_SELECTOR_REQUIRED")
-        if version("mcp") != "1.28.1":
+        if version("mcp") != "1.30.0":
             raise RuntimeError("CONSUMER_MCP_PIN_CHANGED")
         import httpx
         from mcp import ClientSession

@@ -52,7 +52,7 @@ def child(state):
     from importlib.metadata import version
     from rasa.utils.licensing import validate_license_from_env
 
-    if version("rasa-pro") != "3.21.0.dev5":
+    if version("rasa-pro") != "3.22.3":
         raise RuntimeError("installed_runtime_pin_changed")
     validate_license_from_env()  # Bundled public-key JWT checks; no remote check.
     write_json(state / "LICENSE-ACCEPTED.json", {"variable": "RASA_LICENSE", "accepted": True,
@@ -148,9 +148,9 @@ def parent():
         ITAM_STARTUP_DUMMY_KEY="startup-only-not-a-credential")
     project = state / "project"
     project.mkdir()
-    (project / "agent.yml").write_text("agent:\n  id: itam-license-startup-check\n  language: en\n  persona: Startup-only class configuration. No conversation is enabled.\n")
+    (project / "agent.yml").write_text("agent:\n  id: itam-license-startup-check\n  language: en\n  persona: Startup-only class configuration. No conversation is enabled.\norchestrator:\n  model_group: startup-only\n")
     (project / "integrations.yml").write_text(
-        "llm:\n  model_group: startup-only\nmodel_groups:\n  - id: startup-only\n"
+        "model_groups:\n  - id: startup-only\n"
         "    models:\n      - provider: openai\n        model: gpt-4o-mini\n"
         "        api_key: ${ITAM_STARTUP_DUMMY_KEY}\n"
         "        api_base: http://127.0.0.1:9/v1\nchannels: {}\n")

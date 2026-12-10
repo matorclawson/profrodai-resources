@@ -78,7 +78,7 @@ class SessionsTests(unittest.IsolatedAsyncioTestCase):
         }
 
     async def test_checks_remote_schemas_before_exposing_session_and_closes(self):
-        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.28.1"):
+        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.30.0"):
             async with NativeERPSessions(self.settings, self.schemas)(context_header="verified-turn"):
                 self.events.append("caller")
         self.assertLess(self.events.index("schemas"), self.events.index("caller"))
@@ -90,7 +90,7 @@ class SessionsTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_schema_mismatch_never_exposes_session_and_closes_both_resources(self):
         self.advertised = ["changed-schema"]
-        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.28.1"):
+        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.30.0"):
             with self.assertRaisesRegex(ValueError, "remote schema"):
                 async with NativeERPSessions(self.settings, self.schemas)(context_header="verified-turn"):
                     self.fail("A changed remote schema reached the caller")
@@ -102,7 +102,7 @@ class SessionsTests(unittest.IsolatedAsyncioTestCase):
                         {"headers": {"host": "other.local"}}]:
             self.events.clear()
             self.request_changes = changes
-            with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.28.1"):
+            with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.30.0"):
                 with self.assertRaisesRegex(PermissionError, "BOUND_ROUTE"):
                     async with NativeERPSessions(self.settings, self.schemas)(context_header="verified-turn"):
                         self.fail("An unbound request reached the caller")
@@ -111,14 +111,14 @@ class SessionsTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_attempt_cap_stops_sdk_repetition(self):
         self.extra_attempts = 4
-        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.28.1"):
+        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.30.0"):
             with self.assertRaisesRegex(PermissionError, "ATTEMPT_BOUND"):
                 async with NativeERPSessions(self.settings, self.schemas)(context_header="verified-turn"):
                     self.fail("Repeated transport attempts reached the caller")
         self.assertNotIn("initialize", self.events)
 
     async def test_whole_session_deadline_closes_resources(self):
-        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.28.1"):
+        with patch.dict(sys.modules, self.modules), patch("native_sessions.version", return_value="1.30.0"):
             with self.assertRaises(TimeoutError):
                 async with NativeERPSessions(self.settings, self.schemas)(context_header="verified-turn"):
                     await asyncio.sleep(2)

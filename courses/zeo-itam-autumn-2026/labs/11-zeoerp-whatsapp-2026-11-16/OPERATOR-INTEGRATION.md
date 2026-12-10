@@ -46,7 +46,7 @@ outcomes. Run only inside the explicitly authorized operator window. Preserve
 NOT_RUN until an actual complete run produces those results.
 
 The dedicated consumer project is `consumer-runtime`. Its universal lock keeps
-Rasa 3.21.0.dev5, MCP 1.28.1, Pydantic 2.13.5 and Core 0.53.5. Core is built
+Rasa 3.22.3, MCP 1.30.0, Pydantic 2.14.4 and Core 0.53.5. Core is built
 from repository commit f050584b074b5fb6be5dad351b50ca4843e37f45, not the public
 package index. The consumer lock is distinct from the producer's MCP 2.3 lock.
 Do not install it into an existing bank-example or producer environment.

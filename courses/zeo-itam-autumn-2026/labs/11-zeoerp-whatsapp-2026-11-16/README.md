@@ -37,7 +37,7 @@ uncertain mutation or send never becomes permission to repeat it.
 
 `native-agent` contains the model project, with seven imported native tools and
 one configured OpenAI model. Credentials are environment references. The native
-adapter requires the existing Rasa 3.21.0.dev5 and MCP 1.28.1 installations; it
+adapter requires the existing Rasa 3.22.3 and MCP 1.30.0 installations; it
 installs nothing. The native prompt budget is the SDK's trimming setting, not a
 proof that every request fits that token count. Actual model behavior and call
 accounting still need the bounded rehearsal.
