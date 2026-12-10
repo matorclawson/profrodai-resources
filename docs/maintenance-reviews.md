@@ -52,4 +52,4 @@ The [documented temporary deadline](maintenance-evidence/2026-11-17-deadline.md)
 
 ## 2026-12-10: locked-dependencies (owner: maintainer), date not renewed
 
-All four lockfiles were reviewed. The order-api and sovereign-agent-book locks are clean. filelock is updated to 4.4.2 in the lab 10 and lab 11 locks. Eight advised packages remain in each lab lock: seven are held back by the `rasa-pro==3.21.0.dev5` pin, and sanic-cors has no fix and is not reached as the labs ship. [Findings, checks and limits](maintenance-evidence/2026-12-10.md). The review date is not renewed.
+All four lockfiles were reviewed. The order-api and sovereign-agent-book locks are clean. The lab 10 and lab 11 locks move to `rasa-pro` 3.22.3 (lab 11 also to `mcp` 1.30.0 and `pydantic` 2.14.4), with the matching configuration change. One advisory stays open in each lab lock: setuptools 83.0.0, held back by `rasa-pro`. [Findings, checks and limits](maintenance-evidence/2026-12-10.md). The review date is not renewed.
